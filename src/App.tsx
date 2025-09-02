@@ -160,7 +160,7 @@ function AppRoutes() {
         } 
       />
       <Route path = "/component" element = {<Component />}/>
-      <Route path = "/middleware" element = {<Middleware apiKey={"YIbJN8iKWGgM"} />}/>
+      <Route path = "/middleware" element = {<Middleware apiKey={"VVcJxytyMpgc"} />}/>
 
     </Routes>
   );

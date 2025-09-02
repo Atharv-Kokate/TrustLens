@@ -816,10 +816,10 @@ export default function Middleware({ apiKey }: { apiKey: string }) {
                 });
               });
 
-              if (!allRequiredFieldsFilled) {
-                alert("Please fill in all required fields before proceeding.");
-                return;
-              }
+              // if (!allRequiredFieldsFilled) {
+              //   alert("Please fill in all required fields before proceeding.");
+              //   return;
+              // }
 
               // Process data and send to parent window
               if (window.opener) {
